@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-agent-core",
+  "version": "0.1.0",
+  "description": "Agent loop, LLM providers, persona, approvals and allowlist for a WhatsApp personal agent",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/index.js"
+  },
+  "bin": {
+    "whatsapp-agent-core": "src/cli.js"
+  }
+}
